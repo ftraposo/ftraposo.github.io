@@ -1,5 +1,5 @@
 ---
-title: "Public goods"
+title: "Software and resources"
 permalink: "/publicgood/"
 layout: page
 ---
@@ -17,4 +17,12 @@ If you would like me to add your published/unpublished paper, <a href="https://f
 
 ## Topics on Machine Learning
 
-- In this Quarto book, I explore some of the things I've used Machine Learning in my research: <a href="https://ftraposo.github.io/causal_inference/" target="_blank">Link Here</a>. 
+- In this Quarto book, I explore some of the things I've used Machine Learning in my research: <a href="https://ftraposo.github.io/machinelearning/" target="_blank">Link Here</a>.
+
+## R Packages
+
+- DELdata: A R data package that contains panel, repeated cross-sectional and cross-country data on foreign aid and development issues.
+  Available: <a href="https://github.com/ftraposo/DELdata" target="_blank">https://github.com/ftraposo/DELdata</a> [Vignette](https://ftraposo.github.io/DELdata/docs/reference/index.html)
+
+
+- AdaptiveInf: A package that helps designing and analysing data from adaptive experiments (In progress).
